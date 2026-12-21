@@ -1,5 +1,7 @@
 # Holy Hand Grenade for Cyberpunk 2077
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-Boosty-F15F2C?logo=boosty&logoColor=white)](https://boosty.to/perseval/donate) [![Support the project](https://img.shields.io/badge/Support_the_project-Boosty-F15F2C?logo=boosty&logoColor=white)](https://boosty.to/perseval)
+
 The Holy Hand Grenade of Antioch in Night City. Throw it, count to three, hear the choir sing "Hallelujah" — and
 watch everything around it go flying: people, cars and whatever else is not nailed down.
 
